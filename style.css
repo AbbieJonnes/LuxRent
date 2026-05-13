@@ -1,0 +1,88 @@
+
+   /* TYPES OF CSS SELECTORS*/
+   /* Univeral Selector*/
+
+   *{
+    margin:0;
+    padding:0;
+    font-family: Arial;
+   }
+   /* ELEMENT SELECTOR*/
+   button{
+    padding: 8px;
+    background-color: blue;
+    color: black;
+    margin: 4px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+   }
+   p{
+    font-family: Arial, Helvetica, sans-serif;
+    color:rgb(244, 14, 14);
+    font-style: italic;
+   }
+
+   body{
+    background-color:black;
+    color: darkgrey;
+   }
+
+   h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color:aquamarine;
+   }
+   h2{
+    font-family: 'Times New Roman', Times, serif;
+    color:bisque;
+   }
+
+   h3{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color:black;
+   }
+   img{
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+   }
+
+   /*Class Selector*/
+   .container{
+    border: 1px solid red;
+    width: 500px;
+    height: 200px;
+    background-color: aqua;
+   }
+   /*logo-text*/
+   .logo-text{
+    font: bold;
+    color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   }
+a{
+    text-decoration: none;
+}
+/* ID Selectors*/
+#portfolio{
+    border: 6px dotted green;
+}
+/*Attribute Selector*/
+a[href]{
+    color: #fff;
+
+}
+
+/*Descedant Selector*/
+div h4{
+    color:blue;
+}
+
+/*Child Selector*/
+div > p {
+    color: green;
+}
+
+   
